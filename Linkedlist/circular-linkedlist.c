@@ -1,4 +1,6 @@
 //circular linked list
+//**************** It follows fully Forward Traversing and partially Backward Traversing ****************
+
 #include<stdio.h>
 #include<conio.h>
 #include<stdlib.h>
@@ -22,7 +24,7 @@ void main()
  int n,choice,data;
  while(1)
 {
- printf("\n*MENNU*\n");
+ printf("\n********************MENU********************\n");
  printf("1.Create\n2.Display\n3.Deleteatbeg\n4.Deleteatend\n5.Deleteatany\n6.insertatbeg\n7.insertatend\n8.insertatany\n9.search\n10.Exit\n");
  printf("Enter your choice:");
  scanf("%d",&choice);//1 2
