@@ -21,6 +21,7 @@ void main()
 {
     while (1) // for(;;)
     {
+        printf("\n********************MENU********************\n");
         printf("Press 1 for Create\nPress 2 for Display\nPress 3 for Insert at beginning\nPress 4 for Insert at End\nPress 5 for Insert at Specific\nPress 6 for Delete at Beginning\nPress 7 for Delete at End\nPress 8 for Delete at Specific\n");
         int ch, n;
         printf("Enter the Choice = ");
@@ -177,7 +178,7 @@ void deleteatbeg()
         printf("\nDeleted = %d Address = %u\n", p->data, p);
         head = head->next;
         free(p);
-        printf("%d     %u", p->data, p);
+        //printf("%d     %u", p->data, p);
         c--;
         printf("\nDeleted Successfully !!\n");
         traverse();
@@ -230,10 +231,10 @@ void deleteatend()
     }
     else
     {
-        while (p->next != NULL)
+        while (p->next != NULL) // checking address
         {
             q = p;
-            p = p->next;
+            p = p->next; // assigning address
         }
         printf("\nDeleted = %d Address = %u\n", p->data, p);
         free(p);
