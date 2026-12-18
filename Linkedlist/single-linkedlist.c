@@ -1,6 +1,5 @@
 // wap to implement a single linked list
 #include <stdio.h>
-#include <conio.h>
 #include <stdlib.h>
 struct Node
 {
@@ -58,7 +57,6 @@ void main()
             exit(0);
         }
     }
-    getch();
 }
 void createlist(int n)
 {

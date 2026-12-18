@@ -2,7 +2,6 @@
 //**************** It follows fully Forward Traversing and partially Backward Traversing ****************
 
 #include<stdio.h>
-#include<conio.h>
 #include<stdlib.h>
 struct node
 {
@@ -57,7 +56,6 @@ void main()
      default:printf("Wrong choice!!!");                     
     }
  }
-getch();
 }
 void create(int n)//n=3
 {
